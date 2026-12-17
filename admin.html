@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel do ateliê — Viasul</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='7' fill='%23F7F3EC'/%3E%3Cpath d='M15.2 3.6h13.6l10.6 10.6v15.6L28.8 40.4H15.2L4.6 29.8V14.2Z' fill='none' stroke='%23954C36' stroke-width='1.6'/%3E%3Cpath d='M13.5 17.5 20.4 29.5 27.3 17.5' fill='none' stroke='%23954C36' stroke-width='2.4' stroke-linecap='square'/%3E%3Cpath d='M35 17.8c-.8-1.2-2.3-1.9-3.8-1.8-1.8.1-3.1 1.4-3 2.9.2 3.2 6.8 2 7 5.1.1 1.6-1.3 2.8-3.2 3' fill='none' stroke='%23954C36' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+<script src="loja.js" defer></script>
+<script src="admin.js" defer></script>
+</head>
+<body>
+
+<div class="aviso-ambiente" id="aviso-ambiente" hidden></div>
+
+<a class="skip-link" href="#admin">Pular para o painel</a>
+
+<header class="admin-topo">
+  <div class="admin-topo-inner">
+    <a class="admin-marca" href="/">
+      <span class="admin-simbolo" aria-hidden="true"><svg viewBox="0 0 40 40" width="22" height="22" fill="none"><path d="M7 10 14.4 28.5 21.8 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M35.6 13c-1.3-1.8-3.6-2.8-5.8-2.5-2.4.3-4.1 1.8-3.9 3.8.3 4.2 9 2.6 9.3 6.8.2 2.2-1.8 3.7-4.4 3.9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span>Viasul <small>painel</small></span>
+    </a>
+    <nav class="admin-nav" aria-label="Seções do painel">
+      <button type="button" class="ativo" data-ir="visao">Visão geral</button>
+      <button type="button" data-ir="produtos">Produtos</button>
+      <button type="button" data-ir="avaliacoes">Avaliações <b id="n-aval" hidden>0</b></button>
+      <button type="button" data-ir="pedidos">Pedidos <b id="n-ped" hidden>0</b></button>
+      <button type="button" data-ir="campanhas">Campanhas</button>
+      <button type="button" data-ir="config">Configurações</button>
+    </nav>
+    <div class="admin-usuario">
+      <a href="/" target="_blank" rel="noopener">Ver o site ↗</a>
+      <button type="button" id="sair">Sair</button>
+    </div>
+  </div>
+</header>
+
+<main class="admin" id="admin">
+  <p class="aviso" id="aviso" role="status" aria-live="polite" hidden></p>
+
+  <!-- VISÃO GERAL -->
+  <section class="tela" data-tela="visao">
+    <h1>Visão geral</h1>
+    <p class="sub">O que está acontecendo no ateliê hoje.</p>
+    <div class="indicadores" id="indicadores"></div>
+    <div class="duas-colunas">
+      <div>
+        <h2>Últimos pedidos</h2>
+        <div id="ultimos-pedidos"></div>
+      </div>
+      <div>
+        <h2>Atalhos</h2>
+        <div class="atalhos">
+          <button class="btn btn-primary" type="button" data-ir="produtos" data-novo="1">Cadastrar peça</button>
+          <button class="btn btn-ghost" type="button" data-ir="avaliacoes">Revisar avaliações</button>
+          <button class="btn btn-ghost" type="button" data-ir="config">Ajustar contatos</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section class="tela" data-tela="produtos" hidden>
+    <div class="tela-topo">
+      <div>
+        <h1>Produtos</h1>
+        <p class="sub">Fotos, textos e publicação. Rascunho não aparece no site.</p>
+      </div>
+      <button class="btn btn-primary" type="button" id="novo-produto">Nova peça</button>
+    </div>
+
+    <div class="filtro-linha">
+      <label class="busca-admin">
+        <span class="sr2">Buscar peça</span>
+        <input id="buscar-produtos" type="search" placeholder="Buscar por nome">
+      </label>
+      <select id="filtro-status" aria-label="Filtrar por status">
+        <option value="todos">Todos</option>
+        <option value="publicado">Publicados</option>
+        <option value="rascunho">Rascunhos</option>
+        <option value="arquivado">Arquivados</option>
+      </select>
+    </div>
+
+    <div class="tabela-wrap">
+      <table class="tabela">
+        <thead><tr><th>Peça</th><th>Categoria</th><th>Preço</th><th>Estoque</th><th>Status</th><th>Avaliação</th><th></th></tr></thead>
+        <tbody id="corpo-produtos"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- EDITOR -->
+  <section class="tela" data-tela="editor" hidden>
+    <div class="tela-topo">
+      <div>
+        <button class="voltar" type="button" data-ir="produtos">← Produtos</button>
+        <h1 id="editor-titulo">Novo anúncio</h1>
+        <p class="sub" id="editor-sub">Preencha, suba a foto e publique. O rascunho salva sozinho.</p>
+      </div>
+      <div class="editor-acoes">
+        <span class="salvo-auto" id="salvo-auto" aria-live="polite"></span>
+        <button class="btn btn-primary" type="button" id="publicar">Publicar no site</button>
+      </div>
+    </div>
+
+    <form class="editor" id="form-produto" novalidate>
+      <div class="editor-col">
+        <h2>Fotos</h2>
+        <div class="drop" id="drop" tabindex="0" role="button" aria-label="Enviar fotos: clique, arraste ou cole com Ctrl+V">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+          <strong>Arraste as fotos aqui</strong>
+          <span>ou clique para escolher · Ctrl+V também funciona</span>
+          <small>A primeira foto vira a capa. JPG, PNG, WebP ou AVIF, até 5 MB.</small>
+          <input id="arquivo" type="file" accept="image/jpeg,image/png,image/webp,image/avif" multiple hidden>
+        </div>
+
+        <div class="fotos" id="fotos"></div>
+
+        <h2 class="espaco">O anúncio</h2>
+        <label for="nome">Nome da peça <abbr title="obrigatório">*</abbr></label>
+        <input id="nome" type="text" maxlength="120" autocomplete="off" required placeholder="Ex.: Bolsa Stitch Terracota">
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" rows="4" maxlength="800" placeholder="Medidas, material, acabamento, cuidados. Aparece na vitrine."></textarea>
+
+        <div class="dupla-campos">
+          <div>
+            <label for="categoria">Categoria <abbr title="obrigatório">*</abbr></label>
+            <select id="categoria" required></select>
+          </div>
+          <div>
+            <label for="preco_min">Preço a partir de <abbr title="obrigatório">*</abbr></label>
+            <input id="preco_min" type="text" inputmode="decimal" placeholder="89,00" required>
+          </div>
+        </div>
+
+        <div class="dupla-campos">
+          <div>
+            <label for="preco_max">Até (opcional)</label>
+            <input id="preco_max" type="text" inputmode="decimal" placeholder="">
+          </div>
+          <div>
+            <label for="estoque">Quantidade disponível <abbr title="obrigatório">*</abbr></label>
+            <input id="estoque" type="number" min="0" step="1" value="5" inputmode="numeric" required>
+          </div>
+        </div>
+
+        <label for="selo">Selo (opcional)</label>
+        <input id="selo" type="text" maxlength="30" placeholder="Novo, Última peça…">
+
+        <label class="marcar"><input id="novidade" type="checkbox"><span>Marcar como lançamento</span></label>
+      </div>
+
+      <aside class="editor-lado">
+        <h2>Como vai aparecer</h2>
+        <div class="previa" id="previa"></div>
+
+        <h2 class="espaco">Publicação</h2>
+        <p class="estado" id="estado-publicacao">Rascunho</p>
+        <p class="dica" id="dica-publicacao">Falta: foto, nome, categoria e preço.</p>
+        <button class="btn btn-ghost largo" type="button" id="despublicar" hidden>Voltar para rascunho</button>
+        <p class="miudo">Publicar exige os quatro itens acima. Sem foto, nome, categoria ou preço o botão fica bloqueado.</p>
+      </aside>
+    </form>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="tela" data-tela="avaliacoes" hidden>
+    <h1>Avaliações</h1>
+    <p class="sub">Aprovar libera na vitrine. Recusar mantém o histórico oculto.</p>
+    <div id="lista-avaliacoes"></div>
+  </section>
+
+  <!-- PEDIDOS -->
+  <section class="tela" data-tela="pedidos" hidden>
+    <h1>Pedidos</h1>
+    <p class="sub">Cada pedido chegou pelo WhatsApp do site. Atualize o andamento.</p>
+    <div id="lista-pedidos"></div>
+  </section>
+
+  <!-- CAMPANHAS -->
+  <section class="tela" data-tela="campanhas" hidden>
+    <h1>Campanhas</h1>
+    <p class="sub">Os anúncios do carrossel do topo. Até cinco.</p>
+    <div id="lista-campanhas"></div>
+    <h2 class="espaco">Nova campanha</h2>
+    <form class="form-simples" id="form-campanha">
+      <div class="dupla-campos">
+        <div><label for="camp-titulo">Título</label><input id="camp-titulo" type="text" maxlength="80" required></div>
+        <div><label for="camp-chamada">Chamada do botão</label><input id="camp-chamada" type="text" maxlength="80" placeholder="Ver a coleção →" required></div>
+      </div>
+      <div class="dupla-campos">
+        <div><label for="camp-rotulo">Rótulo pequeno</label><input id="camp-rotulo" type="text" maxlength="40" placeholder="Coleção"></div>
+        <div><label for="camp-destino">Link de destino</label><input id="camp-destino" type="text" maxlength="60" value="#vitrine"></div>
+      </div>
+      <label for="camp-imagem">URL da imagem</label>
+      <input id="camp-imagem" type="text" required>
+      <button class="btn btn-primary" type="submit">Adicionar campanha</button>
+    </form>
+  </section>
+
+  <!-- CONFIG -->
+  <section class="tela" data-tela="config" hidden>
+    <h1>Configurações</h1>
+    <p class="sub">Contato, redes e o aviso do topo do site.</p>
+    <form class="form-simples" id="form-config">
+      <label for="cfg-whatsapp">WhatsApp (só números, com 55)</label>
+      <input id="cfg-whatsapp" type="text" inputmode="numeric">
+      <label for="cfg-telefone">Telefone como aparece no site</label>
+      <input id="cfg-telefone" type="text">
+      <label for="cfg-email">E-mail de contato</label>
+      <input id="cfg-email" type="email">
+      <label for="cfg-aviso">Aviso do topo</label>
+      <input id="cfg-aviso" type="text">
+      <div class="dupla-campos">
+        <div><label for="cfg-instagram">Instagram</label><input id="cfg-instagram" type="text"></div>
+        <div><label for="cfg-facebook">Facebook</label><input id="cfg-facebook" type="text"></div>
+      </div>
+      <div class="dupla-campos">
+        <div><label for="cfg-tiktok">TikTok</label><input id="cfg-tiktok" type="text"></div>
+        <div><label for="cfg-x">X</label><input id="cfg-x" type="text"></div>
+      </div>
+      <button class="btn btn-primary" type="submit">Salvar configurações</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>

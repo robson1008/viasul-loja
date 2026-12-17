@@ -1,0 +1,366 @@
+/* Páginas de conta, entrar e painel — base compartilhada. */
+
+.pagina-conta {
+  background: var(--cream);
+  min-height: 100vh;
+}
+
+.pagina-conta .header-main {
+  min-height: 72px;
+}
+
+.pagina-conta .header-link {
+  display: inline-flex;
+  margin-left: auto;
+}
+
+.conta-painel.container,
+.conta-wrap {
+  max-width: 480px;
+  margin-inline: auto;
+  padding: 30px var(--gutter) 60px;
+}
+
+.conta-card {
+  background: var(--paper);
+  border: var(--line);
+  padding: 24px;
+}
+
+.abas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin-bottom: 20px;
+  border-bottom: var(--line);
+}
+
+.aba {
+  padding: 11px 4px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.aba.ativa {
+  color: var(--cocoa);
+  border-color: var(--clay);
+}
+
+.conta-card h1,
+.conta-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+form label {
+  display: block;
+  margin: 14px 0 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="password"],
+form input[type="search"],
+form textarea,
+form select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid rgba(42, 32, 26, 0.3);
+  border-radius: var(--radius);
+  background: var(--cream);
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+form input:focus-visible,
+form textarea:focus-visible,
+form select:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 1px;
+  background: var(--paper);
+}
+
+form input[aria-invalid="true"] {
+  border-color: #b03c2c;
+}
+
+/* botão de ver a senha digitada */
+.campo-senha {
+  position: relative;
+  display: block;
+}
+
+.campo-senha input {
+  padding-right: 46px;
+}
+
+.ver-senha {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  opacity: 0.6;
+  transition: opacity 0.15s ease, background 0.15s ease;
+}
+
+.ver-senha:hover {
+  opacity: 1;
+  background: rgba(42, 32, 26, 0.07);
+}
+
+.ver-senha:focus-visible {
+  opacity: 1;
+  outline: 2px solid var(--clay);
+  outline-offset: 1px;
+}
+
+.ver-senha[aria-pressed="true"] {
+  opacity: 1;
+}
+
+.ver-senha .risco {
+  display: none;
+}
+
+.ver-senha[aria-pressed="true"] .risco {
+  display: inline;
+}
+
+.largo {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.marcar {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  margin-top: 14px;
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.marcar input {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  flex: none;
+  accent-color: var(--clay);
+}
+
+.miudo {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+}
+
+.aviso {
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(160, 79, 55, 0.4);
+  background: rgba(160, 79, 55, 0.08);
+  font-size: 0.82rem;
+}
+
+.aviso.ok {
+  border-color: rgba(63, 69, 47, 0.4);
+  background: rgba(63, 69, 47, 0.08);
+  color: var(--olive);
+}
+
+.campo-erro {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.72rem;
+  color: #b03c2c;
+}
+
+@media (min-width: 600px) {
+  .conta-wrap {
+    padding-top: 52px;
+  }
+
+  .conta-card {
+    padding: 30px;
+  }
+}
+
+/* Minha conta */
+
+.conta-painel {
+  padding-block: 30px 70px;
+  max-width: 900px;
+}`
+
+.titulo-linha {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.titulo-linha h1 {
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+}
+
+.conta-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-bottom: var(--line);
+  margin-bottom: 22px;
+}
+
+.conta-menu button {
+  padding: 10px 14px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.conta-menu button.ativa {
+  color: var(--cocoa);
+  border-color: var(--clay);
+}
+
+.bloco {
+  max-width: 560px;
+}
+
+.bloco h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.bloco form {
+  margin-top: 8px;
+}
+
+.bloco form .btn {
+  margin-top: 16px;
+}
+
+input:disabled {
+  opacity: 0.6;
+}
+
+.dupla {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 10px;
+}
+
+.item-pedido {
+  border: var(--line);
+  background: var(--paper);
+  padding: 14px;
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+}
+
+.item-pedido header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  color: var(--ink-muted);
+  font-size: 0.74rem;
+}
+
+.item-pedido ul {
+  display: grid;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.item-pedido strong {
+  font-size: 0.95rem;
+}
+
+.selo-status {
+  padding: 2px 8px;
+  border-radius: 2px;
+  background: var(--cream);
+  font-size: 0.66rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cocoa-soft);
+}
+
+.grade-favoritos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.fav-item {
+  border: var(--line);
+  background: var(--paper);
+  font-size: 0.8rem;
+}
+
+.fav-item img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.fav-item div {
+  padding: 8px 9px 10px;
+}
+
+.fav-item a {
+  font-weight: 500;
+}
+
+.fav-item p {
+  color: var(--ink-muted);
+  font-size: 0.74rem;
+  margin-top: 2px;
+}
+
+.endereco {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: var(--line);
+  font-size: 0.84rem;
+}
+
+.vazio {
+  grid-column: 1 / -1;
+  color: var(--ink-muted);
+  font-size: 0.84rem;
+  padding-block: 10px;
+}
+
+@media (min-width: 600px) {
+  .grade-favoritos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

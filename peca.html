@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peça — Viasul</title>
+<meta name="description" content="Detalhes da peça, opções de personalização e pedido pelo WhatsApp na Viasul.">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='7' fill='%23F7F3EC'/%3E%3Cpath d='M15.2 3.6h13.6l10.6 10.6v15.6L28.8 40.4H15.2L4.6 29.8V14.2Z' fill='none' stroke='%23954C36' stroke-width='1.6'/%3E%3Cpath d='M13.5 17.5 20.4 29.5 27.3 17.5' fill='none' stroke='%23954C36' stroke-width='2.4' stroke-linecap='square'/%3E%3Cpath d='M35 17.8c-.8-1.2-2.3-1.9-3.8-1.8-1.8.1-3.1 1.4-3 2.9.2 3.2 6.8 2 7 5.1.1 1.6-1.3 2.8-3.2 3' fill='none' stroke='%23954C36' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Work+Sans:wght@300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/peca.css">
+<script src="/loja.js" defer></script>
+<script src="/peca.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#peca">Pular para a peça</a>
+
+<header class="site-header">
+  <div class="container header-main">
+    <a class="brand" href="/" aria-label="Viasul — início">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="32" height="32" fill="none"><path d="M7 10 14.4 28.5 21.8 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M35.6 13c-1.3-1.8-3.6-2.8-5.8-2.5-2.4.3-4.1 1.8-3.9 3.8.3 4.2 9 2.6 9.3 6.8.2 2.2-1.8 3.7-4.4 3.9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span class="brand-text">Viasul</span>
+    </a>
+    <a class="header-link" href="/">Voltar à vitrine</a>
+    <div class="header-actions">
+      <button class="icon-action" type="button" id="abrir-sacola" aria-label="Abrir sacola">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="sacola-count" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="peca container" id="peca">
+  <nav class="breadcrumb" aria-label="Você está em">
+    <a href="/">Início</a><span aria-hidden="true">/</span>
+    <a href="/#vitrine" id="crumb-cat">Vitrine</a><span aria-hidden="true">/</span>
+    <span aria-current="page" id="crumb-nome">Peça</span>
+  </nav>
+
+  <p class="aviso" id="aviso" role="status" aria-live="polite" hidden></p>
+
+  <div class="peca-grid" id="peca-conteudo">
+    <div class="galeria">
+      <div class="galeria-mini" id="galeria-mini" role="group" aria-label="Miniaturas das fotos">
+        <button type="button" class="mini-vaga" aria-hidden="true" tabindex="-1"></button>
+        <button type="button" class="mini-vaga" aria-hidden="true" tabindex="-1"></button>
+        <button type="button" class="mini-vaga" aria-hidden="true" tabindex="-1"></button>
+        <button type="button" class="mini-vaga" aria-hidden="true" tabindex="-1"></button>
+        <button type="button" class="mini-vaga" aria-hidden="true" tabindex="-1"></button>
+      </div>
+      <div class="galeria-principal">
+        <img id="foto-principal" src="" alt="">
+        <button class="galeria-seta prev" type="button" id="foto-prev" aria-label="Foto anterior">‹</button>
+        <button class="galeria-seta next" type="button" id="foto-next" aria-label="Próxima foto">›</button>
+        <span class="galeria-conta" id="galeria-conta" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="info">
+      <p class="info-cat" id="categoria"></p>
+      <h1 id="nome">Carregando…</h1>
+
+      <div class="info-avaliacao">
+        <span class="estrelas-botao" id="estrelas-voto" role="group" aria-label="Dar nota para esta peça"></span>
+        <b id="nota"></b>
+        <a href="#avaliacoes-lista" id="votos"></a>
+        <span class="info-cod">cód. <span id="codigo"></span></span>
+      </div>
+
+      <p class="info-estoque" id="estoque" aria-live="polite"></p>
+
+      <div class="info-preco">
+        <p class="info-de" id="preco-de" hidden></p>
+        <p class="info-por" id="preco"></p>
+        <p class="info-parcela" id="parcela"></p>
+      </div>
+
+      <p class="info-desc" id="descricao"></p>
+
+      <div class="info-opcoes">
+        <p class="rotulo">Cor do fio</p>
+        <div class="cores" id="cores"></div>
+        <p class="escolha" id="cor-escolhida">Cru natural</p>
+
+        <label class="rotulo" for="medida">Medida ou observação</label>
+        <input id="medida" type="text" placeholder="Ex.: 30 cm, com alça maior">
+      </div>
+
+      <div class="info-quantidade">
+        <span class="rotulo">Quantidade</span>
+        <span class="qtd">
+          <button type="button" id="menos" aria-label="Diminuir">−</button>
+          <output id="qtd-valor">1</output>
+          <button type="button" id="mais" aria-label="Aumentar">+</button>
+        </span>
+      </div>
+
+      <div class="info-acoes">
+        <button class="btn btn-primary" type="button" id="adicionar">Adicionar à sacola</button>
+        <a class="btn btn-ghost" id="whatsapp" href="#">Pedir no WhatsApp</a>
+      </div>
+
+      <button class="btn btn-ghost largo" type="button" id="favoritar" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20s-7-4.35-7-9a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 4.65-7 9-7 9Z"/></svg>
+        <span>Favoritar</span>
+      </button>
+
+      <ul class="info-selos">
+        <li><span aria-hidden="true">✦</span><div><strong>Feito à mão, sob encomenda</strong><small>Uma peça por vez, com foto de aprovação antes do envio.</small></div></li>
+        <li><span aria-hidden="true">❧</span><div><strong>Fibras escolhidas a dedo</strong><small>Algodão e fio de malha com toque macio e boa durabilidade.</small></div></li>
+        <li><span aria-hidden="true">↺</span><div><strong>Envio com rastreio</strong><small>Embalagem protegida e cartão escrito à mão para todo o Brasil.</small></div></li>
+      </ul>
+
+      <div class="info-frete">
+        <label for="cep">Calcular frete</label>
+        <div class="frete-linha">
+          <input id="cep" type="text" inputmode="numeric" maxlength="9" placeholder="00000-000">
+          <button class="btn btn-ghost" type="button" id="calc-frete">Calcular</button>
+        </div>
+        <p class="frete-resultado" id="frete-resultado" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <section class="avaliacoes" id="avaliacoes-lista" hidden aria-labelledby="aval-titulo">
+    <h2 id="aval-titulo">Avaliações de quem comprou</h2>
+    <div id="aval-lista"></div>
+  </section>
+
+  <section class="relacionados" id="relacionados" hidden aria-labelledby="rel-titulo">
+    <h2 id="rel-titulo">Combina com esta peça</h2>
+    <ul class="rel-lista" id="rel-lista"></ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-bottom">
+    <p>© <span id="ano"></span> Viasul. Todos os direitos reservados.</p>
+    <p>Preços e contatos fictícios, para demonstração.</p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="painel" id="painel-sacola" aria-labelledby="sacola-title" aria-hidden="true">
+  <div class="painel-head">
+    <h2 id="sacola-title">Sua sacola</h2>
+    <button type="button" class="fechar" data-fechar aria-label="Fechar sacola">✕</button>
+  </div>
+  <div class="painel-body" id="sacola-itens"></div>
+  <div class="painel-foot sacola-foot">
+    <div class="sacola-total"><span>Subtotal</span><strong id="sacola-total">R$ 0,00</strong></div>
+    <p class="sacola-obs">Frete e personalização combinados no WhatsApp.</p>
+    <a class="btn btn-primary" id="finalizar" href="#">Finalizar no WhatsApp</a>
+  </div>
+</aside>
+</body>
+</html>

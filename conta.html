@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minha conta — Viasul</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='7' fill='%23F7F3EC'/%3E%3Cpath d='M15.2 3.6h13.6l10.6 10.6v15.6L28.8 40.4H15.2L4.6 29.8V14.2Z' fill='none' stroke='%23954C36' stroke-width='1.6'/%3E%3Cpath d='M13.5 17.5 20.4 29.5 27.3 17.5' fill='none' stroke='%23954C36' stroke-width='2.4' stroke-linecap='square'/%3E%3Cpath d='M35 17.8c-.8-1.2-2.3-1.9-3.8-1.8-1.8.1-3.1 1.4-3 2.9.2 3.2 6.8 2 7 5.1.1 1.6-1.3 2.8-3.2 3' fill='none' stroke='%23954C36' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="conta.css">
+<script src="loja.js" defer></script>
+<script src="conta.js" defer></script>
+</head>
+<body class="pagina-conta">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container header-main">
+    <a class="brand" href="/" aria-label="Viasul — início">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="32" height="32" fill="none"><path d="M7 10 14.4 28.5 21.8 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter"/><path d="M35.6 13c-1.3-1.8-3.6-2.8-5.8-2.5-2.4.3-4.1 1.8-3.9 3.8.3 4.2 9 2.6 9.3 6.8.2 2.2-1.8 3.7-4.4 3.9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+      <span class="brand-text">Viasul</span>
+    </a>
+    <a class="header-link" href="/">Voltar à loja</a>
+  </div>
+</header>
+
+<main class="conta-painel" id="conteudo">
+  <div class="container">
+    <p class="eyebrow">Minha conta</p>
+    <div class="titulo-linha">
+      <h1 id="saudacao">Olá</h1>
+      <button class="btn btn-ghost" type="button" id="sair">Sair da conta</button>
+    </div>
+    <p class="aviso" id="aviso" role="status" aria-live="polite" hidden></p>
+
+    <nav class="conta-menu" aria-label="Seções da conta">
+      <button type="button" class="ativa" data-secao="dados">Meus dados</button>
+      <button type="button" data-secao="favoritos">Favoritos</button>
+      <button type="button" data-secao="pedidos">Pedidos</button>
+      <button type="button" data-secao="enderecos">Endereços</button>
+      <button type="button" data-secao="senha">Senha</button>
+    </nav>
+
+    <section class="bloco" data-painel="dados">
+      <h2>Meus dados</h2>
+      <form id="form-dados" novalidate>
+        <label for="nome">Nome</label>
+        <input id="nome" type="text" autocomplete="name">
+        <label for="whats">WhatsApp</label>
+        <input id="whats" type="tel" autocomplete="tel">
+        <label for="email">E-mail</label>
+        <input id="email" type="email" disabled>
+        <label class="marcar">
+          <input id="marketing" type="checkbox">
+          <span>Quero receber novidades e promoções em primeira mão.</span>
+        </label>
+        <button class="btn btn-primary" type="submit">Salvar dados</button>
+      </form>
+    </section>
+
+    <section class="bloco" data-painel="favoritos" hidden>
+      <h2>Favoritos</h2>
+      <div class="grade-favoritos" id="favoritos"></div>
+    </section>
+
+    <section class="bloco" data-painel="pedidos" hidden>
+      <h2>Pedidos</h2>
+      <div id="pedidos"></div>
+    </section>
+
+    <section class="bloco" data-painel="enderecos" hidden>
+      <h2>Endereços</h2>
+      <div id="enderecos"></div>
+      <form id="form-endereco" novalidate>
+        <label for="cep">CEP</label>
+        <input id="cep" type="text" inputmode="numeric" maxlength="9">
+        <div class="dupla">
+          <div><label for="rua">Rua</label><input id="rua" type="text"></div>
+          <div class="curto"><label for="numero">Número</label><input id="numero" type="text"></div>
+        </div>
+        <label for="complemento">Complemento (opcional)</label>
+        <input id="complemento" type="text">
+        <div class="dupla">
+          <div><label for="cidade">Cidade</label><input id="cidade" type="text"></div>
+          <div class="curto"><label for="uf">UF</label><input id="uf" type="text" maxlength="2"></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Salvar endereço</button>
+      </form>
+    </section>
+
+    <section class="bloco" data-painel="senha" hidden>
+      <h2>Trocar senha</h2>
+      <form id="form-senha" novalidate>
+        <label for="atual">Senha atual</label>
+        <input id="atual" type="password" autocomplete="current-password">
+        <label for="nova">Nova senha</label>
+        <input id="nova" type="password" autocomplete="new-password" minlength="8">
+        <p class="miudo">Pelo menos 8 caracteres, com letras e números.</p>
+        <button class="btn btn-primary" type="submit">Trocar senha</button>
+      </form>
+    </section>
+  </div>
+</main>
+</body>
+</html>

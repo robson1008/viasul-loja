@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Banco e logs locais
+loja.db
+loja.db-shm
+loja.db-wal
+*.log
+tunel.atual.txt
+LINK-PUBLICO.txt
+
+# Pasta gerada pelo server.py no start (cópia dos arquivos públicos)
+public/
+
+# Fotos enviadas pelo painel
+uploads/*
+!uploads/.gitkeep
+
+# Binário do túnel (53 MB) — instruções no COMO-RODAR.md
+ferramentas/
