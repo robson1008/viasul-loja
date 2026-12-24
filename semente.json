@@ -5,7 +5,7 @@
    "email": "admin@viasul.com.br",
    "nome": "Ateliê",
    "whatsapp": "11988887777",
-   "senha_hash": "pbkdf2$210000$3608dac40f80c8d7082fe48faa67a40a$cc5df87f05d970302256922943759858ee71d4cdba566568b6b56bf5fd335a72",
+   "senha_hash": "pbkdf2$210000$ce4d1724e78c8878b4012c5358db4c36$c0c7e4fdc263d38f916405a4c30e485ad9089820a8a1f1aa02f75cb0d016b467",
    "papel": "admin",
    "marketing": 0,
    "criado_em": "2026-12-11T01:50:42+00:00"
