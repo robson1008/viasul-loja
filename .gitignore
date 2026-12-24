@@ -19,3 +19,7 @@ uploads/*
 
 # Binário do túnel (53 MB) — instruções no COMO-RODAR.md
 ferramentas/
+
+# Backup local e teste
+loja.db.bkp
+teste-*.db
