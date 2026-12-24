@@ -976,5 +976,5 @@ if __name__ == "__main__":
     preparar()
     print(f"\n  Viasul no ar:  http://localhost:{PORTA}")
     print(f"  Painel do ateliê:     http://localhost:{PORTA}/admin\n")
-    print("  Admin: admin@viasul.com.br / atelie123\n")
+    print(f"  Admin: admin@viasul.com.br / {os.environ.get('ADMIN_SENHA', '(senha do .env)')}\n")
     ThreadingHTTPServer(("127.0.0.1", PORTA), Handler).serve_forever()
