@@ -11,124 +11,8 @@
    "criado_em": "2026-12-11T01:50:42+00:00"
   }
  ],
- "sessoes": [
-  {
-   "token": "aSQuWDoFgiCmTrbcf8ztLotHaHXxUBHyjvIc1Ow7C_k",
-   "usuario_id": 2,
-   "criado_em": "2026-12-11T01:54:05+00:00",
-   "expira_em": "2027-01-10T01:54:05+00:00"
-  },
-  {
-   "token": "b4vsi3wtMoNqTb2gzHNrUTk2mMWxr1fuvNKlK4cE6Ww",
-   "usuario_id": 2,
-   "criado_em": "2026-12-11T01:54:05+00:00",
-   "expira_em": "2027-01-10T01:54:05+00:00"
-  },
-  {
-   "token": "EmR7VRw-t7OJrdVcm4c3pbCRIGujb5ecImC5VWErxyA",
-   "usuario_id": 2,
-   "criado_em": "2026-12-11T01:54:30+00:00",
-   "expira_em": "2027-01-10T01:54:30+00:00"
-  },
-  {
-   "token": "KiYqWF2h2pwBk4wxI1KjD_57WufJLoR8w2lbK6RqFQ8",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T01:55:01+00:00",
-   "expira_em": "2027-01-10T01:55:01+00:00"
-  },
-  {
-   "token": "h8X-LelDdRDyWJGQUqsDkUywhE2U1EcDKgLahtNJ_qQ",
-   "usuario_id": 2,
-   "criado_em": "2026-12-11T01:55:01+00:00",
-   "expira_em": "2027-01-10T01:55:01+00:00"
-  },
-  {
-   "token": "OPSvilhM9WY6pRym1mzhEQz80gQ3GQtTd13Smgc05Zo",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T01:55:27+00:00",
-   "expira_em": "2027-01-10T01:55:27+00:00"
-  },
-  {
-   "token": "pFzWqzq_fNtXw2Ula0n0WlvYfzEKOWjywURiOXgZAuY",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T01:55:54+00:00",
-   "expira_em": "2027-01-10T01:55:54+00:00"
-  },
-  {
-   "token": "UzEHZIR8DhjKyCzU4iGe2z8XaI7Fc6QlB6UmNS1hZ5Y",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T01:56:29+00:00",
-   "expira_em": "2027-01-10T01:56:29+00:00"
-  },
-  {
-   "token": "F1vp-Sh7rjpXiTcESrvj3Q7YydhJP8yTFug54FYBUgc",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T01:59:51+00:00",
-   "expira_em": "2027-01-10T01:59:51+00:00"
-  },
-  {
-   "token": "XXT6gSbsDkBb-IxyDD20wMcxBGJx0AF90PzjRaAsvYY",
-   "usuario_id": 3,
-   "criado_em": "2026-12-11T02:29:06+00:00",
-   "expira_em": "2027-01-10T02:29:06+00:00"
-  },
-  {
-   "token": "n4o-uMRV7j3I4POVO2aNSOjcoo2H1GRVw-n7WbUYSPA",
-   "usuario_id": 3,
-   "criado_em": "2026-12-11T02:30:35+00:00",
-   "expira_em": "2027-01-10T02:30:35+00:00"
-  },
-  {
-   "token": "mWYy9RMwgUPZs0hctxbgiN81NcCngJPcfywYIiFZWW4",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T02:45:41+00:00",
-   "expira_em": "2027-01-10T02:45:41+00:00"
-  },
-  {
-   "token": "CZC0WVjYqnoesXhWlIc3uK-FrWoDdAqwKeF9k7-Hbhs",
-   "usuario_id": 1,
-   "criado_em": "2026-12-11T15:08:59+00:00",
-   "expira_em": "2027-01-10T15:08:59+00:00"
-  },
-  {
-   "token": "W2QLfhPjFiXZxIYvVdq0oOuke2HUSDMuyi0SrzcTiZ4",
-   "usuario_id": 1,
-   "criado_em": "2026-12-12T16:16:07+00:00",
-   "expira_em": "2027-01-11T16:16:07+00:00"
-  },
-  {
-   "token": "WIYUJXLVTZjIH5JN6i7BLg9K9yc7VB1xBXEvrYSN4BU",
-   "usuario_id": 1,
-   "criado_em": "2026-12-14T20:36:23+00:00",
-   "expira_em": "2027-01-13T20:36:23+00:00"
-  },
-  {
-   "token": "_BKBR0exY9uqJzc-E8Li5XZe2zwcM8AMfJ7W2aXTs7I",
-   "usuario_id": 1,
-   "criado_em": "2026-12-14T20:39:23+00:00",
-   "expira_em": "2027-01-13T20:39:23+00:00"
-  },
-  {
-   "token": "ssomN5z2wN1cFMnqu6wer9oEjRrJ2TYot2As0i7dQz8",
-   "usuario_id": 1,
-   "criado_em": "2026-12-24T14:15:00+00:00",
-   "expira_em": "2027-01-23T14:15:00+00:00"
-  },
-  {
-   "token": "ihDH1xQpyYqPzmzvKmZhY3hPtSGxvoC2d0djxCmNPn8",
-   "usuario_id": 1,
-   "criado_em": "2026-12-24T14:21:27+00:00",
-   "expira_em": "2027-01-23T14:21:27+00:00"
-  }
- ],
- "tokens_magicos": [
-  {
-   "token": "GsOminxjVv1m9o474IYGVtqroEZFkau4",
-   "usuario_id": 3,
-   "expira_em": "2026-12-11T02:59:07+00:00",
-   "usado": 0
-  }
- ],
+ "sessoes": [],
+ "tokens_magicos": [],
  "categorias": [
   {
    "slug": "bolsas",
@@ -164,11 +48,11 @@
    "selo": "Mais pedida",
    "nota": 4.901587301587302,
    "votos": 63,
-   "visitas": 995,
+   "visitas": 996,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 2,
@@ -183,10 +67,10 @@
    "nota": 4.8,
    "votos": 41,
    "visitas": 872,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 3,
@@ -201,10 +85,10 @@
    "nota": 4.7,
    "votos": 28,
    "visitas": 762,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 4,
@@ -219,10 +103,10 @@
    "nota": 4.9,
    "votos": 73,
    "visitas": 1256,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 5,
@@ -237,10 +121,10 @@
    "nota": 4.8,
    "votos": 35,
    "visitas": 690,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 6,
@@ -255,10 +139,10 @@
    "nota": 4.6,
    "votos": 22,
    "visitas": 520,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 7,
@@ -273,10 +157,10 @@
    "nota": 4.7,
    "votos": 31,
    "visitas": 612,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 8,
@@ -291,10 +175,10 @@
    "nota": 4.5,
    "votos": 18,
    "visitas": 481,
+   "estoque": 0,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 0
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 9,
@@ -309,10 +193,10 @@
    "nota": 5.0,
    "votos": 26,
    "visitas": 901,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 10,
@@ -327,10 +211,10 @@
    "nota": 4.8,
    "votos": 19,
    "visitas": 541,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 11,
@@ -345,10 +229,10 @@
    "nota": 4.9,
    "votos": 14,
    "visitas": 731,
+   "estoque": 5,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 5
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   },
   {
    "id": 12,
@@ -363,10 +247,10 @@
    "nota": 4.138461538461539,
    "votos": 13,
    "visitas": 441,
+   "estoque": 2,
    "status": "publicado",
    "criado_em": "2026-12-11T01:49:15+00:00",
-   "atualizado_em": "2026-12-11T01:49:15+00:00",
-   "estoque": 2
+   "atualizado_em": "2026-12-11T01:49:15+00:00"
   }
  ],
  "produto_imagens": [
@@ -452,20 +336,6 @@
    "produto_id": 12,
    "arquivo": "https://images.pexels.com/photos/33207480/pexels-photo-33207480.jpeg?auto=compress&cs=tinysrgb&w=800",
    "alt": "Bolsa pequena de crochê cru na mão, sob luz natural",
-   "ordem": 0
-  },
-  {
-   "id": 13,
-   "produto_id": 13,
-   "arquivo": "/uploads/13-a3cbf99b8649.png",
-   "alt": "",
-   "ordem": 0
-  },
-  {
-   "id": 14,
-   "produto_id": 14,
-   "arquivo": "/uploads/14-8bd351c556f5.png",
-   "alt": "",
    "ordem": 0
   },
   {
@@ -754,104 +624,5 @@
    "valor": "https://x.com/"
   }
  ],
- "auditoria": [
-  {
-   "id": 1,
-   "usuario_id": 2,
-   "acao": "cadastro",
-   "detalhe": "teste@ex.com",
-   "criado_em": "2026-12-11T01:54:05+00:00"
-  },
-  {
-   "id": 2,
-   "usuario_id": 1,
-   "acao": "produto.criar",
-   "detalhe": "almofada-teste",
-   "criado_em": "2026-12-11T01:55:01+00:00"
-  },
-  {
-   "id": 3,
-   "usuario_id": 1,
-   "acao": "produto.imagem",
-   "detalhe": "13-a3cbf99b8649.png",
-   "criado_em": "2026-12-11T01:56:29+00:00"
-  },
-  {
-   "id": 4,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "almofada-teste",
-   "criado_em": "2026-12-11T01:56:29+00:00"
-  },
-  {
-   "id": 5,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "almofada-teste",
-   "criado_em": "2026-12-11T02:10:55+00:00"
-  },
-  {
-   "id": 6,
-   "usuario_id": 3,
-   "acao": "cadastro",
-   "detalhe": "irmao@ex.com",
-   "criado_em": "2026-12-11T02:29:06+00:00"
-  },
-  {
-   "id": 7,
-   "usuario_id": 1,
-   "acao": "produto.criar",
-   "detalhe": "bolsa-de-teste",
-   "criado_em": "2026-12-11T13:37:45+00:00"
-  },
-  {
-   "id": 8,
-   "usuario_id": 1,
-   "acao": "produto.imagem",
-   "detalhe": "14-8bd351c556f5.png",
-   "criado_em": "2026-12-11T13:37:45+00:00"
-  },
-  {
-   "id": 9,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "bolsa-de-teste",
-   "criado_em": "2026-12-11T13:38:49+00:00"
-  },
-  {
-   "id": 10,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "bolsa-de-teste",
-   "criado_em": "2026-12-11T13:41:02+00:00"
-  },
-  {
-   "id": 11,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "bolsa-de-teste",
-   "criado_em": "2026-12-11T13:53:00+00:00"
-  },
-  {
-   "id": 12,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "bolsa-de-teste",
-   "criado_em": "2026-12-11T13:53:36+00:00"
-  },
-  {
-   "id": 13,
-   "usuario_id": 1,
-   "acao": "produto.editar",
-   "detalhe": "bolsa-de-teste",
-   "criado_em": "2026-12-11T13:53:45+00:00"
-  },
-  {
-   "id": 14,
-   "usuario_id": 1,
-   "acao": "conta.editar",
-   "detalhe": "",
-   "criado_em": "2026-12-14T20:39:38+00:00"
-  }
- ]
+ "auditoria": []
 }
