@@ -933,8 +933,12 @@ class Handler(BaseHTTPRequestHandler):
             caminho = "/index.html"
         if caminho == "/admin":
             caminho = "/admin.html"
-        if caminho == "/conta":
+        if caminho in ("/conta", "/conta/"):
             caminho = "/conta.html"
+        if caminho in ("/entrar", "/entrar/"):
+            caminho = "/entrar.html"
+        if caminho in ("/privacidade", "/privacidade/"):
+            caminho = "/privacidade.html"
         if caminho.startswith("/peca/"):
             caminho = "/peca.html"
 

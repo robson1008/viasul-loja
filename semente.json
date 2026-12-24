@@ -1,0 +1,857 @@
+{
+ "usuarios": [
+  {
+   "id": 1,
+   "email": "admin@viasul.com.br",
+   "nome": "Ateliê",
+   "whatsapp": "11988887777",
+   "senha_hash": "pbkdf2$210000$3608dac40f80c8d7082fe48faa67a40a$cc5df87f05d970302256922943759858ee71d4cdba566568b6b56bf5fd335a72",
+   "papel": "admin",
+   "marketing": 0,
+   "criado_em": "2026-12-11T01:50:42+00:00"
+  }
+ ],
+ "sessoes": [
+  {
+   "token": "aSQuWDoFgiCmTrbcf8ztLotHaHXxUBHyjvIc1Ow7C_k",
+   "usuario_id": 2,
+   "criado_em": "2026-12-11T01:54:05+00:00",
+   "expira_em": "2027-01-10T01:54:05+00:00"
+  },
+  {
+   "token": "b4vsi3wtMoNqTb2gzHNrUTk2mMWxr1fuvNKlK4cE6Ww",
+   "usuario_id": 2,
+   "criado_em": "2026-12-11T01:54:05+00:00",
+   "expira_em": "2027-01-10T01:54:05+00:00"
+  },
+  {
+   "token": "EmR7VRw-t7OJrdVcm4c3pbCRIGujb5ecImC5VWErxyA",
+   "usuario_id": 2,
+   "criado_em": "2026-12-11T01:54:30+00:00",
+   "expira_em": "2027-01-10T01:54:30+00:00"
+  },
+  {
+   "token": "KiYqWF2h2pwBk4wxI1KjD_57WufJLoR8w2lbK6RqFQ8",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T01:55:01+00:00",
+   "expira_em": "2027-01-10T01:55:01+00:00"
+  },
+  {
+   "token": "h8X-LelDdRDyWJGQUqsDkUywhE2U1EcDKgLahtNJ_qQ",
+   "usuario_id": 2,
+   "criado_em": "2026-12-11T01:55:01+00:00",
+   "expira_em": "2027-01-10T01:55:01+00:00"
+  },
+  {
+   "token": "OPSvilhM9WY6pRym1mzhEQz80gQ3GQtTd13Smgc05Zo",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T01:55:27+00:00",
+   "expira_em": "2027-01-10T01:55:27+00:00"
+  },
+  {
+   "token": "pFzWqzq_fNtXw2Ula0n0WlvYfzEKOWjywURiOXgZAuY",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T01:55:54+00:00",
+   "expira_em": "2027-01-10T01:55:54+00:00"
+  },
+  {
+   "token": "UzEHZIR8DhjKyCzU4iGe2z8XaI7Fc6QlB6UmNS1hZ5Y",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T01:56:29+00:00",
+   "expira_em": "2027-01-10T01:56:29+00:00"
+  },
+  {
+   "token": "F1vp-Sh7rjpXiTcESrvj3Q7YydhJP8yTFug54FYBUgc",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T01:59:51+00:00",
+   "expira_em": "2027-01-10T01:59:51+00:00"
+  },
+  {
+   "token": "XXT6gSbsDkBb-IxyDD20wMcxBGJx0AF90PzjRaAsvYY",
+   "usuario_id": 3,
+   "criado_em": "2026-12-11T02:29:06+00:00",
+   "expira_em": "2027-01-10T02:29:06+00:00"
+  },
+  {
+   "token": "n4o-uMRV7j3I4POVO2aNSOjcoo2H1GRVw-n7WbUYSPA",
+   "usuario_id": 3,
+   "criado_em": "2026-12-11T02:30:35+00:00",
+   "expira_em": "2027-01-10T02:30:35+00:00"
+  },
+  {
+   "token": "mWYy9RMwgUPZs0hctxbgiN81NcCngJPcfywYIiFZWW4",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T02:45:41+00:00",
+   "expira_em": "2027-01-10T02:45:41+00:00"
+  },
+  {
+   "token": "CZC0WVjYqnoesXhWlIc3uK-FrWoDdAqwKeF9k7-Hbhs",
+   "usuario_id": 1,
+   "criado_em": "2026-12-11T15:08:59+00:00",
+   "expira_em": "2027-01-10T15:08:59+00:00"
+  },
+  {
+   "token": "W2QLfhPjFiXZxIYvVdq0oOuke2HUSDMuyi0SrzcTiZ4",
+   "usuario_id": 1,
+   "criado_em": "2026-12-12T16:16:07+00:00",
+   "expira_em": "2027-01-11T16:16:07+00:00"
+  },
+  {
+   "token": "WIYUJXLVTZjIH5JN6i7BLg9K9yc7VB1xBXEvrYSN4BU",
+   "usuario_id": 1,
+   "criado_em": "2026-12-14T20:36:23+00:00",
+   "expira_em": "2027-01-13T20:36:23+00:00"
+  },
+  {
+   "token": "_BKBR0exY9uqJzc-E8Li5XZe2zwcM8AMfJ7W2aXTs7I",
+   "usuario_id": 1,
+   "criado_em": "2026-12-14T20:39:23+00:00",
+   "expira_em": "2027-01-13T20:39:23+00:00"
+  },
+  {
+   "token": "ssomN5z2wN1cFMnqu6wer9oEjRrJ2TYot2As0i7dQz8",
+   "usuario_id": 1,
+   "criado_em": "2026-12-24T14:15:00+00:00",
+   "expira_em": "2027-01-23T14:15:00+00:00"
+  },
+  {
+   "token": "ihDH1xQpyYqPzmzvKmZhY3hPtSGxvoC2d0djxCmNPn8",
+   "usuario_id": 1,
+   "criado_em": "2026-12-24T14:21:27+00:00",
+   "expira_em": "2027-01-23T14:21:27+00:00"
+  }
+ ],
+ "tokens_magicos": [
+  {
+   "token": "GsOminxjVv1m9o474IYGVtqroEZFkau4",
+   "usuario_id": 3,
+   "expira_em": "2026-12-11T02:59:07+00:00",
+   "usado": 0
+  }
+ ],
+ "categorias": [
+  {
+   "slug": "bolsas",
+   "nome": "Bolsas",
+   "ordem": 1
+  },
+  {
+   "slug": "mesa",
+   "nome": "Mesa & cozinha",
+   "ordem": 2
+  },
+  {
+   "slug": "decoracao",
+   "nome": "Decoração",
+   "ordem": 3
+  },
+  {
+   "slug": "kits",
+   "nome": "Kits presente",
+   "ordem": 4
+  }
+ ],
+ "produtos": [
+  {
+   "id": 1,
+   "slug": "bolsa-stitch-terracota",
+   "nome": "Bolsa Stitch Terracota",
+   "descricao": "Ponto apertado, alça reforçada e forro de algodão. 24 × 18 cm.",
+   "categoria": "bolsas",
+   "preco_min": 189.0,
+   "preco_max": null,
+   "novidade": 1,
+   "selo": "Mais pedida",
+   "nota": 4.901587301587302,
+   "votos": 63,
+   "visitas": 995,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 2,
+   "slug": "bolsa-palha-mare",
+   "nome": "Bolsa Palha Maré",
+   "descricao": "Trançado à mão, alças em couro e forro removível. 32 × 26 cm.",
+   "categoria": "bolsas",
+   "preco_min": 159.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.8,
+   "votos": 41,
+   "visitas": 872,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 3,
+   "slug": "bolsa-ponto-jasmim",
+   "nome": "Bolsa Ponto Jasmim",
+   "descricao": "Ponto floral, fechamento em botão e cor à sua escolha.",
+   "categoria": "bolsas",
+   "preco_min": 169.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.7,
+   "votos": 28,
+   "visitas": 762,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 4,
+   "slug": "sousplat-duna",
+   "nome": "Sousplat Duna",
+   "descricao": "Par de sousplats redondos, 34 cm, em crochê firme.",
+   "categoria": "mesa",
+   "preco_min": 89.0,
+   "preco_max": null,
+   "novidade": 1,
+   "selo": "Novo",
+   "nota": 4.9,
+   "votos": 73,
+   "visitas": 1256,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 5,
+   "slug": "cesto-onda",
+   "nome": "Cesto Onda",
+   "descricao": "Cesto redondo e firme, 28 cm de diâmetro, com alças.",
+   "categoria": "mesa",
+   "preco_min": 129.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.8,
+   "votos": 35,
+   "visitas": 690,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 6,
+   "slug": "descanso-norte",
+   "nome": "Descanso de Panela Norte",
+   "descricao": "Par de descansos grossos, 20 cm, laváveis à mão.",
+   "categoria": "mesa",
+   "preco_min": 79.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.6,
+   "votos": 22,
+   "visitas": 520,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 7,
+   "slug": "almofada-trama-crua",
+   "nome": "Almofada Trama Crua",
+   "descricao": "Capa em crochê rendado com zíper invisível. Enchimento à parte.",
+   "categoria": "decoracao",
+   "preco_min": 119.0,
+   "preco_max": null,
+   "novidade": 1,
+   "selo": "",
+   "nota": 4.7,
+   "votos": 31,
+   "visitas": 612,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 8,
+   "slug": "cachepo-raiz",
+   "nome": "Cachepô Raiz",
+   "descricao": "Capinha de vaso para plantas de até 15 cm, com corda de pendurar.",
+   "categoria": "decoracao",
+   "preco_min": 69.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.5,
+   "votos": 18,
+   "visitas": 481,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 0
+  },
+  {
+   "id": 9,
+   "slug": "kit-cafe-manha",
+   "nome": "Kit Café da Manhã",
+   "descricao": "2 sousplats, par de descansos e cartão à mão em caixa kraft.",
+   "categoria": "kits",
+   "preco_min": 239.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "Presente",
+   "nota": 5.0,
+   "votos": 26,
+   "visitas": 901,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 10,
+   "slug": "kit-banheiro-calmo",
+   "nome": "Kit Banheiro Calmo",
+   "descricao": "Dois potes de crochê para hastes e algodão, com tampa de madeira.",
+   "categoria": "kits",
+   "preco_min": 189.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.8,
+   "votos": 19,
+   "visitas": 541,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 11,
+   "slug": "manta-ombro-aurora",
+   "nome": "Manta de Ombro Aurora",
+   "descricao": "Manta leve em fio de malha, 90 × 60 cm, tons sortidos.",
+   "categoria": "decoracao",
+   "preco_min": 149.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "Edição limitada",
+   "nota": 4.9,
+   "votos": 14,
+   "visitas": 731,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 5
+  },
+  {
+   "id": 12,
+   "slug": "necessaire-crua",
+   "nome": "Necessaire Crua",
+   "descricao": "Fecho metálico, forro impermeável e alça de pulso. 20 × 12 cm.",
+   "categoria": "bolsas",
+   "preco_min": 139.0,
+   "preco_max": null,
+   "novidade": 0,
+   "selo": "",
+   "nota": 4.138461538461539,
+   "votos": 13,
+   "visitas": 441,
+   "status": "publicado",
+   "criado_em": "2026-12-11T01:49:15+00:00",
+   "atualizado_em": "2026-12-11T01:49:15+00:00",
+   "estoque": 2
+  }
+ ],
+ "produto_imagens": [
+  {
+   "id": 1,
+   "produto_id": 1,
+   "arquivo": "https://images.pexels.com/photos/25469611/pexels-photo-25469611.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Bolsa de crochê em algodão cru com acabamento marrom, apoiada na grama",
+   "ordem": 0
+  },
+  {
+   "id": 2,
+   "produto_id": 2,
+   "arquivo": "https://images.pexels.com/photos/5591743/pexels-photo-5591743.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Bolsa de palha trançada com alça de corda sobre areia clara",
+   "ordem": 0
+  },
+  {
+   "id": 3,
+   "produto_id": 3,
+   "arquivo": "https://images.pexels.com/photos/38791655/pexels-photo-38791655.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Bolsas de crochê em tons naturais penduradas ao ar livre",
+   "ordem": 0
+  },
+  {
+   "id": 4,
+   "produto_id": 4,
+   "arquivo": "https://images.pexels.com/photos/32112422/pexels-photo-32112422.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Sousplat redondo de crochê em tom areia sob xícara de café",
+   "ordem": 0
+  },
+  {
+   "id": 5,
+   "produto_id": 5,
+   "arquivo": "https://images.pexels.com/photos/10554836/pexels-photo-10554836.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Cestos de fibra natural com tecidos dobrados dentro",
+   "ordem": 0
+  },
+  {
+   "id": 6,
+   "produto_id": 6,
+   "arquivo": "https://images.pexels.com/photos/4554335/pexels-photo-4554335.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Descanso redondo de fibra natural trançada sobre fundo branco",
+   "ordem": 0
+  },
+  {
+   "id": 7,
+   "produto_id": 7,
+   "arquivo": "https://images.pexels.com/photos/2959583/pexels-photo-2959583.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Cama acolhedora com almofadas de textura, manta e plantas",
+   "ordem": 0
+  },
+  {
+   "id": 8,
+   "produto_id": 8,
+   "arquivo": "https://images.pexels.com/photos/15228303/pexels-photo-15228303.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Cachepô de macramê com planta pendurada em parede clara",
+   "ordem": 0
+  },
+  {
+   "id": 9,
+   "produto_id": 9,
+   "arquivo": "https://images.pexels.com/photos/34972177/pexels-photo-34972177.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Presente embrulhado em papel kraft com fita dourada sobre mesa",
+   "ordem": 0
+  },
+  {
+   "id": 10,
+   "produto_id": 10,
+   "arquivo": "https://images.pexels.com/photos/5264802/pexels-photo-5264802.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Potes de crochê brancos com algodão em prateleira clara",
+   "ordem": 0
+  },
+  {
+   "id": 11,
+   "produto_id": 11,
+   "arquivo": "https://images.pexels.com/photos/10544565/pexels-photo-10544565.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Manta de crochê listrada em tons de lilás e cru sobre banco de madeira",
+   "ordem": 0
+  },
+  {
+   "id": 12,
+   "produto_id": 12,
+   "arquivo": "https://images.pexels.com/photos/33207480/pexels-photo-33207480.jpeg?auto=compress&cs=tinysrgb&w=800",
+   "alt": "Bolsa pequena de crochê cru na mão, sob luz natural",
+   "ordem": 0
+  },
+  {
+   "id": 13,
+   "produto_id": 13,
+   "arquivo": "/uploads/13-a3cbf99b8649.png",
+   "alt": "",
+   "ordem": 0
+  },
+  {
+   "id": 14,
+   "produto_id": 14,
+   "arquivo": "/uploads/14-8bd351c556f5.png",
+   "alt": "",
+   "ordem": 0
+  },
+  {
+   "id": 15,
+   "produto_id": 4,
+   "arquivo": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80",
+   "alt": "Mesa posta com sousplats",
+   "ordem": 1
+  },
+  {
+   "id": 16,
+   "produto_id": 4,
+   "arquivo": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do acabamento",
+   "ordem": 2
+  },
+  {
+   "id": 17,
+   "produto_id": 12,
+   "arquivo": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do ponto e do fecho",
+   "ordem": 1
+  },
+  {
+   "id": 18,
+   "produto_id": 12,
+   "arquivo": "https://images.unsplash.com/photo-1586105251261-72a756497a11?auto=format&fit=crop&w=800&q=80",
+   "alt": "Peça apoiada em superfície clara",
+   "ordem": 2
+  },
+  {
+   "id": 19,
+   "produto_id": 1,
+   "arquivo": "https://images.unsplash.com/photo-1592078615290-033ee584e267?auto=format&fit=crop&w=800&q=80",
+   "alt": "Bolsa em uso",
+   "ordem": 1
+  },
+  {
+   "id": 20,
+   "produto_id": 1,
+   "arquivo": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe da trama",
+   "ordem": 2
+  },
+  {
+   "id": 21,
+   "produto_id": 2,
+   "arquivo": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do trançado",
+   "ordem": 1
+  },
+  {
+   "id": 22,
+   "produto_id": 2,
+   "arquivo": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80",
+   "alt": "Bolsa em ambiente de casa",
+   "ordem": 2
+  },
+  {
+   "id": 23,
+   "produto_id": 3,
+   "arquivo": "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80",
+   "alt": "Bolsa pendurada",
+   "ordem": 1
+  },
+  {
+   "id": 24,
+   "produto_id": 3,
+   "arquivo": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do ponto floral",
+   "ordem": 2
+  },
+  {
+   "id": 25,
+   "produto_id": 5,
+   "arquivo": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80",
+   "alt": "Cesto em uso na sala",
+   "ordem": 1
+  },
+  {
+   "id": 26,
+   "produto_id": 5,
+   "arquivo": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do fio",
+   "ordem": 2
+  },
+  {
+   "id": 27,
+   "produto_id": 6,
+   "arquivo": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80",
+   "alt": "Descansos na mesa",
+   "ordem": 1
+  },
+  {
+   "id": 28,
+   "produto_id": 6,
+   "arquivo": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe da fibra",
+   "ordem": 2
+  },
+  {
+   "id": 29,
+   "produto_id": 7,
+   "arquivo": "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80",
+   "alt": "Almofada no sofá",
+   "ordem": 1
+  },
+  {
+   "id": 30,
+   "produto_id": 7,
+   "arquivo": "https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do crochê",
+   "ordem": 2
+  },
+  {
+   "id": 31,
+   "produto_id": 8,
+   "arquivo": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80",
+   "alt": "Cachepô em parede clara",
+   "ordem": 1
+  },
+  {
+   "id": 32,
+   "produto_id": 8,
+   "arquivo": "https://images.unsplash.com/photo-1592434134753-a70baf7979d5?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe do trançado",
+   "ordem": 2
+  },
+  {
+   "id": 33,
+   "produto_id": 9,
+   "arquivo": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=80",
+   "alt": "Itens do kit",
+   "ordem": 1
+  },
+  {
+   "id": 34,
+   "produto_id": 9,
+   "arquivo": "https://images.unsplash.com/photo-1522758971460-1d21eed7dc1d?auto=format&fit=crop&w=800&q=80",
+   "alt": "Embalagem do presente",
+   "ordem": 2
+  },
+  {
+   "id": 35,
+   "produto_id": 10,
+   "arquivo": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=800&q=80",
+   "alt": "Potes no banheiro",
+   "ordem": 1
+  },
+  {
+   "id": 36,
+   "produto_id": 10,
+   "arquivo": "https://images.unsplash.com/photo-1618172193763-c511deb635ca?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe da tampa",
+   "ordem": 2
+  },
+  {
+   "id": 37,
+   "produto_id": 11,
+   "arquivo": "https://images.unsplash.com/photo-1522758971460-1d21eed7dc1d?auto=format&fit=crop&w=800&q=80",
+   "alt": "Manta dobrada",
+   "ordem": 1
+  },
+  {
+   "id": 38,
+   "produto_id": 11,
+   "arquivo": "https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=800&q=80",
+   "alt": "Detalhe das listras",
+   "ordem": 2
+  }
+ ],
+ "avaliacoes": [
+  {
+   "id": 2,
+   "produto_id": 12,
+   "usuario_id": null,
+   "autor": "Cliente",
+   "nota": 1,
+   "texto": "",
+   "status": "aprovada",
+   "criado_em": "2026-12-11T19:30:48+00:00"
+  }
+ ],
+ "favoritos": [
+  {
+   "usuario_id": 2,
+   "produto_id": 1,
+   "criado_em": "2026-12-11T01:54:30+00:00"
+  },
+  {
+   "usuario_id": 3,
+   "produto_id": 1,
+   "criado_em": "2026-12-11T02:29:07+00:00"
+  }
+ ],
+ "enderecos": [],
+ "pedidos": [],
+ "campanhas": [
+  {
+   "id": 1,
+   "titulo": "Ponto a ponto",
+   "chamada": "Ver a coleção →",
+   "rotulo": "Coleção",
+   "imagem": "https://images.pexels.com/photos/7585570/pexels-photo-7585570.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "destino": "#vitrine",
+   "nota": 4.9,
+   "ativo": 1,
+   "ordem": 1
+  },
+  {
+   "id": 2,
+   "titulo": "Bolsas que duram",
+   "chamada": "Ver bolsas →",
+   "rotulo": "Favoritas",
+   "imagem": "https://images.pexels.com/photos/25469611/pexels-photo-25469611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "destino": "#vitrine",
+   "nota": 4.8,
+   "ativo": 1,
+   "ordem": 2
+  },
+  {
+   "id": 3,
+   "titulo": "Textura à mesa",
+   "chamada": "Ver mesa →",
+   "rotulo": "Mesa posta",
+   "imagem": "https://images.pexels.com/photos/32112422/pexels-photo-32112422.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "destino": "#vitrine",
+   "nota": 4.9,
+   "ativo": 1,
+   "ordem": 3
+  },
+  {
+   "id": 4,
+   "titulo": "Casa com afeto",
+   "chamada": "Ver decoração →",
+   "rotulo": "Decoração",
+   "imagem": "https://images.pexels.com/photos/2959583/pexels-photo-2959583.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "destino": "#vitrine",
+   "nota": 4.7,
+   "ativo": 1,
+   "ordem": 4
+  },
+  {
+   "id": 5,
+   "titulo": "Para quem você gosta",
+   "chamada": "Ver kits →",
+   "rotulo": "Presentes",
+   "imagem": "https://images.pexels.com/photos/34972177/pexels-photo-34972177.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "destino": "#vitrine",
+   "nota": 5.0,
+   "ativo": 1,
+   "ordem": 5
+  }
+ ],
+ "config": [
+  {
+   "chave": "whatsapp",
+   "valor": "5511999999999"
+  },
+  {
+   "chave": "telefone_exibicao",
+   "valor": "(11) 99999-9999"
+  },
+  {
+   "chave": "email_contato",
+   "valor": "contato@viasul.com.br"
+  },
+  {
+   "chave": "aviso_frete",
+   "valor": "Frete grátis acima de R$ 350 para todo o Brasil · peças feitas sob encomenda"
+  },
+  {
+   "chave": "instagram",
+   "valor": "https://instagram.com/"
+  },
+  {
+   "chave": "facebook",
+   "valor": "https://facebook.com/"
+  },
+  {
+   "chave": "tiktok",
+   "valor": "https://tiktok.com/"
+  },
+  {
+   "chave": "x",
+   "valor": "https://x.com/"
+  }
+ ],
+ "auditoria": [
+  {
+   "id": 1,
+   "usuario_id": 2,
+   "acao": "cadastro",
+   "detalhe": "teste@ex.com",
+   "criado_em": "2026-12-11T01:54:05+00:00"
+  },
+  {
+   "id": 2,
+   "usuario_id": 1,
+   "acao": "produto.criar",
+   "detalhe": "almofada-teste",
+   "criado_em": "2026-12-11T01:55:01+00:00"
+  },
+  {
+   "id": 3,
+   "usuario_id": 1,
+   "acao": "produto.imagem",
+   "detalhe": "13-a3cbf99b8649.png",
+   "criado_em": "2026-12-11T01:56:29+00:00"
+  },
+  {
+   "id": 4,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "almofada-teste",
+   "criado_em": "2026-12-11T01:56:29+00:00"
+  },
+  {
+   "id": 5,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "almofada-teste",
+   "criado_em": "2026-12-11T02:10:55+00:00"
+  },
+  {
+   "id": 6,
+   "usuario_id": 3,
+   "acao": "cadastro",
+   "detalhe": "irmao@ex.com",
+   "criado_em": "2026-12-11T02:29:06+00:00"
+  },
+  {
+   "id": 7,
+   "usuario_id": 1,
+   "acao": "produto.criar",
+   "detalhe": "bolsa-de-teste",
+   "criado_em": "2026-12-11T13:37:45+00:00"
+  },
+  {
+   "id": 8,
+   "usuario_id": 1,
+   "acao": "produto.imagem",
+   "detalhe": "14-8bd351c556f5.png",
+   "criado_em": "2026-12-11T13:37:45+00:00"
+  },
+  {
+   "id": 9,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "bolsa-de-teste",
+   "criado_em": "2026-12-11T13:38:49+00:00"
+  },
+  {
+   "id": 10,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "bolsa-de-teste",
+   "criado_em": "2026-12-11T13:41:02+00:00"
+  },
+  {
+   "id": 11,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "bolsa-de-teste",
+   "criado_em": "2026-12-11T13:53:00+00:00"
+  },
+  {
+   "id": 12,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "bolsa-de-teste",
+   "criado_em": "2026-12-11T13:53:36+00:00"
+  },
+  {
+   "id": 13,
+   "usuario_id": 1,
+   "acao": "produto.editar",
+   "detalhe": "bolsa-de-teste",
+   "criado_em": "2026-12-11T13:53:45+00:00"
+  },
+  {
+   "id": 14,
+   "usuario_id": 1,
+   "acao": "conta.editar",
+   "detalhe": "",
+   "criado_em": "2026-12-14T20:39:38+00:00"
+  }
+ ]
+}

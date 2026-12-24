@@ -12,6 +12,53 @@
   var usuario = null;
   var favoritado = false;
   var qtdMax = 1;
+  var CHAVE_SACOLA = "casacroche_sacola";
+
+  function lerSacola() {
+    try {
+      var s = localStorage.getItem(CHAVE_SACOLA);
+      sacola = s ? JSON.parse(s) || [] : [];
+    } catch (e) { sacola = []; }
+  }
+
+  function gravarSacola() {
+    try { localStorage.setItem(CHAVE_SACOLA, JSON.stringify(sacola)); } catch (e) {}
+  }
+
+  // itens vindos da vitrine têm só {id, qtd}: completa nome/preço/foto pelo catálogo
+  var catalogoCache = null;
+
+  function enriquecerSacola() {
+    var faltando = sacola.filter(function (i) { return !i.nome || !i.preco; });
+    if (!faltando.length) return;
+    if (catalogoCache) {
+      aplicarCatalogo(catalogoCache);
+      return;
+    }
+    if (enriquecerSacola._indo) return;
+    enriquecerSacola._indo = true;
+    Loja.api("/catalogo").then(function (cat) {
+      catalogoCache = cat.produtos || [];
+      enriquecerSacola._indo = false;
+      aplicarCatalogo(catalogoCache);
+    }).catch(function () { enriquecerSacola._indo = false; });
+  }
+
+  function aplicarCatalogo(lista) {
+    var mudou = false;
+    sacola.forEach(function (item) {
+      if (item.nome && item.preco) return;
+      var p = lista.find(function (x) { return x.id === item.id; });
+      if (!p) return;
+      item.nome = p.nome;
+      item.preco = p.preco_min;
+      item.foto = p.imagens && p.imagens[0] ? p.imagens[0].arquivo : "";
+      item.cor = item.cor || "Cru natural";
+      item.medida = item.medida || "";
+      mudou = true;
+    });
+    if (mudou) { gravarSacola(); renderSacola(); }
+  }
 
   function mostrarEstoque() {
     var alvo = document.getElementById("estoque");
@@ -71,6 +118,17 @@
     mostrarEstoque();
     qtdMax = Math.max(1, produto.estoque);
     document.getElementById("ano").textContent = new Date().getFullYear();
+    lerSacola();
+    if (sacola.some(function (i) { return !i.nome || !i.preco; })) {
+      // item herdado da vitrine: espera o catálogo antes de desenhar
+      Loja.api("/catalogo").then(function (cat) {
+        catalogoCache = cat.produtos || [];
+        aplicarCatalogo(catalogoCache);
+        renderSacola();
+      }).catch(function () { renderSacola(); });
+    } else {
+      renderSacola();
+    }
 
     if (produto.preco_max && produto.preco_max > produto.preco_min) {
       var de = document.getElementById("preco-de");
@@ -226,7 +284,29 @@
   document.getElementById("adicionar").addEventListener("click", function () {
     if (produto.estoque <= 0) return;
     var medida = document.getElementById("medida").value.trim();
-    sacola.push({ id: produto.id, qtd: qtd, cor: cor, medida: medida, nome: produto.nome, preco: produto.preco_min, foto: produto.imagens[0].arquivo });
+    var limite = Math.max(1, produto.estoque);
+    var igual = sacola.find(function (i) {
+      return i.id === produto.id && i.cor === cor && (i.medida || "") === medida;
+    });
+    var jaTem = igual ? igual.qtd : 0;
+    if (jaTem >= limite) {
+      mostrar("Só temos " + produto.estoque + " dessa peça.");
+      return;
+    }
+    if (igual) {
+      igual.qtd = Math.min(limite, igual.qtd + qtd);
+    } else {
+      sacola.push({
+        id: produto.id,
+        qtd: Math.min(limite, qtd),
+        cor: cor,
+        medida: medida,
+        nome: produto.nome,
+        preco: produto.preco_min,
+        foto: produto.imagens[0].arquivo
+      });
+    }
+    gravarSacola();
     renderSacola();
     abrirSacola();
     mostrar("Peça adicionada à sacola.", true);
@@ -355,15 +435,16 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") fecharSacola(); });
 
   function renderSacola() {
+    enriquecerSacola();
     var caixa = document.getElementById("sacola-itens");
     var total = 0;
     if (!sacola.length) {
       caixa.innerHTML = '<p class="sacola-vazia">Sacola vazia.</p>';
     } else {
       caixa.innerHTML = sacola.map(function (i, n) {
-        total += i.preco * i.qtd;
-        return '<article class="item-sacola"><img src="' + i.foto + '" alt="">' +
-          "<div><h3>" + i.nome + "</h3><p>" + reais(i.preco) + " · " + i.cor +
+        total += (i.preco || 0) * i.qtd;
+        return '<article class="item-sacola"><img src="' + (i.foto || "") + '" alt="">' +
+          "<div><h3>" + (i.nome || "Peça") + "</h3><p>" + reais(i.preco || 0) + " · " + (i.cor || "Cru natural") +
           (i.medida ? " · " + i.medida : "") + "</p>" +
           '<span class="qtd">' + i.qtd + "x</span></div>" +
           '<button type="button" class="remover" data-tirar="' + n + '">remover</button></article>';
@@ -371,6 +452,7 @@
       caixa.querySelectorAll("[data-tirar]").forEach(function (b) {
         b.addEventListener("click", function () {
           sacola.splice(Number(b.dataset.tirar), 1);
+          gravarSacola();
           renderSacola();
         });
       });
@@ -386,11 +468,18 @@
       finalizar.href = Loja.linkWhats(dados.config.whatsapp, "Oi! Quero fazer uma encomenda.");
     } else {
       var linhas = sacola.map(function (i) {
-        return "• " + i.qtd + "x " + i.nome + " (" + i.cor + (i.medida ? ", " + i.medida : "") + ")";
+        return "• " + i.qtd + "x " + (i.nome || "Peça id " + i.id) + (i.cor ? " (" + i.cor : "") +
+          (i.medida ? ", " + i.medida : "") + (i.cor ? ")" : "");
       }).join("\n");
       finalizar.href = Loja.linkWhats(dados.config.whatsapp, "Oi! Quero encomendar:\n" + linhas);
       finalizar.target = "_blank";
       finalizar.rel = "noopener";
     }
   }
+
+  window.addEventListener("storage", function (e) {
+    if (e.key !== CHAVE_SACOLA) return;
+    lerSacola();
+    renderSacola();
+  });
 })();
