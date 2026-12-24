@@ -965,7 +965,8 @@ def preparar() -> None:
     os.makedirs(PUBLICO, exist_ok=True)
     for arquivo in ("index.html", "styles.css", "script.js", "loja.js", "admin.html", "admin.css", "admin.js",
                     "conta.html", "conta.css", "conta.js", "entrar.html", "entrar.js", "privacidade.html",
-                    "peca.html", "peca.css", "peca.js"):
+                    "peca.html", "peca.css", "peca.js",
+                    "manifest.json", "robots.txt", "sitemap.xml"):
         origem = os.path.join(BASE, arquivo)
         if os.path.isfile(origem):
             shutil.copy2(origem, os.path.join(PUBLICO, arquivo))

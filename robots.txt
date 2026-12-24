@@ -1,0 +1,16 @@
+# Viasul - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://viasul.com.br/sitemap.xml
+
+# Disallow private areas
+Disallow: /admin
+Disallow: /entrar.html
+Disallow: /conta.html
+Disallow: /api/
+Disallow: /uploads/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10

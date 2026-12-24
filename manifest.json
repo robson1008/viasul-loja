@@ -1,0 +1,36 @@
+{
+  "name": "Viasul",
+  "short_name": "Viasul",
+  "description": "Bolsas, cestos, sousplats e presentes feitos à mão em crochê e fibras naturais. Peças únicas, personalizadas e enviadas para todo o Brasil.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#a04f37",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F7F3EC'/%3E%3Cg fill='none' stroke='%23954C36' stroke-width='2.4'%3E%3Cellipse cx='32' cy='29' rx='15' ry='10'/%3E%3Cellipse cx='32' cy='29' rx='7' ry='4.6'/%3E%3Cpath d='M32 39v14M27 45h10M23 51h18' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Ver ofertas",
+      "short_name": "Ofertas",
+      "description": "Ver promoções da semana",
+      "url": "/#promocoes",
+      "icons": [{ "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a04f36' stroke-width='2'%3E%3Cpath d='M8 21l4-12h6l-4 12H8z'/%3E%3Cpath d='M12 3v18'/%3E%3C/svg%3E", "sizes": "96x96" }]
+    },
+    {
+      "name": "Nova encomenda",
+      "short_name": "Encomendar",
+      "description": "Fazer um pedido personalizado",
+      "url": "/#vitrine",
+      "icons": [{ "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a04f36' stroke-width='2'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E", "sizes": "96x96" }]
+    }
+  ]
+}
